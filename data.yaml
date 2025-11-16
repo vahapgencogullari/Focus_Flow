@@ -1,0 +1,12 @@
+# 'Custom_Data' klasörünün yolunu söyle
+
+path: ./Custom_Data 
+
+# Ayrılmış setlerimizin yolları (path'e göre)
+train: images/train 
+val: images/val
+test: images/test
+
+# Sınıf ayarları
+nc: 1
+names: ['face']

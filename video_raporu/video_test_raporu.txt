@@ -1,0 +1,18 @@
+--- SÜRÜCÜ YORGUNLUK TESPİTİ - VİDEO TEST RAPORU ---
+
+Test Videosu: C:/Users/genco/OneDrive/Desktop/Can Dostu/daraset.mp4
+
+Test Tarihi: 2025-11-06 19:41:56
+
+Alarm Eşiği: 3.0 Saniye Kapalı Göz
+
+----------------------------------------------------
+
+
+--- ÖZET İSTATİSTİKLER ---
+Toplam İşlenen Kare Sayısı: 722
+Toplam Video İşlem Süresi: 26.04 saniye
+Ortalama İşlem Hızı (FPS): 27.73 FPS
+Toplam Tetiklenen Alarm Sayısı: 0
+----------------------------------------------------
+

@@ -1,0 +1,9 @@
+# Göz datasetimizin yolu
+path: ./Goz_Data 
+
+train: train/images 
+val: valid/images  
+test: test/images   
+
+nc: 1
+names: ['eye']
